@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan Shaikh | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- Particles -->
+<canvas id="particles"></canvas>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-logo">FS<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="avatar-wrap">
+      <div class="avatar-outer">
+        <div class="avatar-ring-1"></div>
+        <div class="avatar-ring-2"></div>
+        <div class="avatar">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#2e1065"/>
+                <stop offset="100%" stop-color="#0f0a2e"/>
+              </radialGradient>
+              <radialGradient id="skinGrad" cx="50%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#fcd9a0"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </radialGradient>
+              <radialGradient id="shirtGrad" cx="50%" cy="0%" r="100%">
+                <stop offset="0%" stop-color="#7c3aed"/>
+                <stop offset="100%" stop-color="#4c1d95"/>
+              </radialGradient>
+            </defs>
+            <!-- Background -->
+            <circle cx="100" cy="100" r="100" fill="url(#bgGrad)"/>
+            <!-- Shirt / Body -->
+            <ellipse cx="100" cy="175" rx="60" ry="45" fill="url(#shirtGrad)"/>
+            <!-- Neck -->
+            <rect x="88" y="118" width="24" height="22" rx="8" fill="url(#skinGrad)"/>
+            <!-- Head -->
+            <ellipse cx="100" cy="90" rx="40" ry="44" fill="url(#skinGrad)"/>
+            <!-- Hair -->
+            <ellipse cx="100" cy="52" rx="40" ry="18" fill="#1a0a00"/>
+            <ellipse cx="68" cy="72" rx="12" ry="22" fill="#1a0a00"/>
+            <ellipse cx="132" cy="72" rx="12" ry="22" fill="#1a0a00"/>
+            <!-- Ears -->
+            <ellipse cx="60" cy="92" rx="8" ry="10" fill="url(#skinGrad)"/>
+            <ellipse cx="140" cy="92" rx="8" ry="10" fill="url(#skinGrad)"/>
+            <!-- Eyes -->
+            <ellipse cx="85" cy="88" rx="7" ry="8" fill="white"/>
+            <ellipse cx="115" cy="88" rx="7" ry="8" fill="white"/>
+            <circle cx="87" cy="90" r="4.5" fill="#1a0a00"/>
+            <circle cx="117" cy="90" r="4.5" fill="#1a0a00"/>
+            <circle cx="89" cy="88" r="1.5" fill="white"/>
+            <circle cx="119" cy="88" r="1.5" fill="white"/>
+            <!-- Eyebrows -->
+            <path d="M78 79 Q85 75 92 79" stroke="#1a0a00" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M108 79 Q115 75 122 79" stroke="#1a0a00" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Nose -->
+            <path d="M97 95 Q100 103 103 95" stroke="#c97d30" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <!-- Smile -->
+            <path d="M87 108 Q100 118 113 108" stroke="#c97d30" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- Laptop glow hint -->
+            <rect x="72" y="155" width="56" height="6" rx="3" fill="#a78bfa" opacity="0.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="status-badge">
+        <span class="status-dot"></span> Open to Work
+      </div>
+    </div>
+    <div class="hero-text">
+      <p class="hero-greeting">Hey there, I'm</p>
+      <h1 class="hero-name">Faizan<br><span>Shaikh</span></h1>
+      <div class="typewriter-wrap">
+        <span class="typewriter" id="typewriter"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">I build intelligent systems, scalable pipelines, and beautiful products — turning raw data into real impact.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:shaikhfaizan8282@gmail.com" class="social-icon" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com" target="_blank" class="social-icon" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="section-header">
+    <span class="section-tag">01 — About</span>
+    <h2>Who I Am</h2>
+  </div>
+  <div class="about-layout">
+    <!-- Left: Bio -->
+    <div class="about-bio glass reveal">
+      <p class="about-intro">I'm a <span class="accent">Data Analyst</span> at Roserve Enviro Pvt Ltd, working across business intelligence, data engineering, and analytics application development.</p>
+      <p class="about-body">My work spans the full analytics workflow — from pulling raw data out of SAP and ERP systems, building ETL pipelines, modelling it into clean structures, all the way to delivering interactive dashboards and deployed applications that business teams actually use every day.</p>
+      <p class="about-body">I enjoy working across the full stack of data work — not just analysing and reporting, but also building the pipelines, applications, and infrastructure that make data accessible and useful to the people who need it.</p>
+      <div class="about-edu glass-inner">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <p class="edu-title">B.Tech — Electronics & Computer Science Engineering</p>
+          <p class="edu-sub">Rizvi College of Engineering · Mumbai University · CGPA 8/10</p>
+          <p class="edu-honors">🏅 Honors in Artificial Intelligence & Machine Learning</p>
+        </div>
+      </div>
+
+    </div>
+    <!-- Right: What I Do -->
+    <div class="about-right">
+      <div class="what-i-do glass reveal">
+        <h3>What I Do</h3>
+        <div class="do-list">
+          <div class="do-item">
+            <span class="do-icon">📊</span>
+            <div>
+              <p class="do-title">Business Intelligence</p>
+              <p class="do-desc">Power BI dashboards, DAX measures, KPI monitoring, financial & operational reporting</p>
+            </div>
+          </div>
+          <div class="do-item">
+            <span class="do-icon">🔧</span>
+            <div>
+              <p class="do-title">Data Engineering</p>
+              <p class="do-desc">ETL pipelines, data modelling, SQL databases, automated workflows</p>
+            </div>
+          </div>
+          <div class="do-item">
+            <span class="do-icon">🚀</span>
+            <div>
+              <p class="do-title">AI-Powered Applications</p>
+              <p class="do-desc">Building and deploying AI-powered applications, Streamlit tools, and data products end-to-end</p>
+            </div>
+          </div>
+          <div class="do-item">
+            <span class="do-icon">🔍</span>
+            <div>
+              <p class="do-title">Data Analysis</p>
+              <p class="do-desc">Sales analytics, revenue trends, customer behavior, forecasting, performance reporting & data storytelling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card glass">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Dashboards Built</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Apps Deployed</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <div class="section-header">
+    <span class="section-tag">02 — Experience</span>
+    <h2>Where I've Worked</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="timeline-header">
+          <div>
+            <h3>Data Analyst</h3>
+            <p class="company">Roserve Enviro Pvt Ltd</p>
+          </div>
+          <span class="timeline-date">Nov 2025 — Present</span>
+        </div>
+        <ul>
+          <li>Developed & maintained 12+ Power BI dashboards tracking KPIs, sales trends & operational performance</li>
+          <li>Built Python-based ETL pipelines for data extraction, transformation & reporting</li>
+          <li>Designed & deployed a production-ready Asset Management System used org-wide</li>
+          <li>Built Streamlit dashboards for real-time asset monitoring & validation</li>
+          <li>Extracted data from SAP, Unmaze ERP & internal systems with quality validation</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">ETL</span><span class="tag">Streamlit</span><span class="tag">SAP</span><span class="tag">Docker</span>
+        </div>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card glass">
+        <div class="timeline-header">
+          <div>
+            <h3>Data Analyst Intern</h3>
+            <p class="company">Element Materials Technology</p>
+          </div>
+          <span class="timeline-date">Nov 2024 — Apr 2025</span>
+        </div>
+        <ul>
+          <li>Extracted & analyzed data from MS Dynamics 365 CRM for testing transactions & invoices</li>
+          <li>Cleaned & structured raw data using Advanced Excel (VLOOKUP, SUMIFS, Pivot Tables)</li>
+          <li>Built Power BI dashboards to visualize revenue patterns & business insights</li>
+          <li>Created monthly, region-wise & customer-wise sales reports for forecasting</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">CRM</span><span class="tag">DAX</span><span class="tag">Reporting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="section-header">
+    <span class="section-tag">03 — Projects</span>
+    <h2>Things I've Built</h2>
+  </div>
+
+  <!-- Filter Tabs -->
+  <div class="filter-tabs">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="bi">Power BI / Tableau</button>
+    <button class="filter-btn" data-filter="excel">Excel</button>
+    <button class="filter-btn" data-filter="engineering">Data Engineering & Apps</button>
+    <button class="filter-btn" data-filter="analysis">Data Analysis</button>
+
+  </div>
+
+  <!-- CATEGORY: BI -->
+  <div class="proj-category reveal" data-cat="bi">
+    <div class="proj-cat-header">
+      <span class="proj-cat-icon">📊</span>
+      <div>
+        <h3>Business Intelligence</h3>
+        <p>Power BI & Tableau dashboards for financial, operational & customer analytics</p>
+      </div>
+    </div>
+    <div class="proj-case-grid">
+
+      <div class="proj-case glass">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge professional">Professional · Roserve Enviro</span>
+            <span class="proj-status">🔒 Confidential</span>
+          </div>
+          <h4>Consumption vs. Billing Analytics Dashboard</h4>
+          <p class="proj-overview">Interactive Power BI dashboard that brings together separate consumption and billing datasets to support financial and operational analysis across clients and plant sites. Used by management for periodic review and decision-making.</p>
+        </div>
+        <!-- Power BI Tabbed Gallery -->
+        <div class="proj-tabs">
+          <div class="proj-tab-btns">
+            <button class="proj-tab-btn active" data-img="powerbi-db.png" data-caption="Consumption vs Billing — Main Dashboard">Main Dashboard</button>
+            <button class="proj-tab-btn" data-img="powerbi-customerlevel view.png" data-caption="Consumption vs Billing — Customer Level View">Customer View</button>
+            <button class="proj-tab-btn" data-img="powerbi-datamodelling.png" data-caption="Consumption vs Billing — Data Model">Data Model</button>
+          </div>
+          <div class="proj-tab-display" onclick="openLightbox(this.dataset.img, this.dataset.caption)" data-img="powerbi-db.png" data-caption="Consumption vs Billing — Main Dashboard">
+            <img id="pbi-tab-img" src="powerbi-db.png" alt="Power BI Dashboard" />
+            <div class="proj-media-overlay"><span>🔍 Click to expand</span></div>
+          </div>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Modelled relationships between separate consumption and billing tables</li>
+              <li>Used Power Query to clean, transform & prepare data for reporting</li>
+              <li>Developed DAX measures for total billing, consumption, MTD/YTD & profitability</li>
+              <li>Implemented client, plant/site & month filters for interactive analysis</li>
+              <li>Enabled cross-client comparisons to support management review</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Analytical Capabilities</p>
+            <div class="highlight-list">
+              <span class="highlight">💰 Billing Revenue Monitoring</span>
+              <span class="highlight">📅 MTD / YTD Analysis</span>
+              <span class="highlight">⚖️ Billing vs Consumption</span>
+              <span class="highlight">🏭 Client-level Performance</span>
+              <span class="highlight">📈 Profitability Metrics</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Data Modelling</span><span class="tag">KPI Development</span>
+        </div>
+      </div>
+
+      <div class="proj-case glass">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge personal">Personal</span>
+            <a href="https://public.tableau.com/app/profile/faizan.shaikh4021/viz/Cust_analysis_17252906151170/Cust_Analysis" target="_blank" class="proj-link">View on Tableau →</a>
+          </div>
+          <h4>Customer Segmentation Analysis</h4>
+          <p class="proj-overview">Interactive Tableau dashboard exploring customer demographics and purchasing behavior to identify meaningful customer segments — designed to support targeted marketing and retention strategy decisions.</p>
+        </div>
+        <!-- Tableau Dashboard Image -->
+        <div class="proj-media" onclick="openLightbox('Tableau-Dashboard.png', 'Customer Segmentation Analysis — Tableau Dashboard')">
+          <img src="Tableau-Dashboard.png" alt="Customer Segmentation Tableau Dashboard" />
+          <div class="proj-media-overlay"><span>🔍 Click to expand</span></div>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Analyzed customer characteristics and purchasing patterns across segments</li>
+              <li>Created interactive Tableau visualizations to explore segment-level trends</li>
+              <li>Investigated how customer insights could support targeted marketing</li>
+              <li>Presented findings visually to support data-driven business decisions</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Analytical Capabilities</p>
+            <div class="highlight-list">
+              <span class="highlight">👥 Customer Segmentation</span>
+              <span class="highlight">🎯 Marketing Insights</span>
+              <span class="highlight">🛒 Purchase Behavior</span>
+              <span class="highlight">📊 Interactive Filters</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Tableau</span><span class="tag">Customer Analytics</span><span class="tag">Data Visualization</span><span class="tag">EDA</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CATEGORY: Excel -->
+  <div class="proj-category reveal" data-cat="excel">
+    <div class="proj-cat-header">
+      <span class="proj-cat-icon">📋</span>
+      <div>
+        <h3>Operational Analytics</h3>
+        <p>Excel-based reporting & KPI dashboards for plant performance monitoring</p>
+      </div>
+    </div>
+    <div class="proj-case-grid">
+
+      <div class="proj-case glass full-width">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge professional">Professional · Roserve Enviro</span>
+            <span class="proj-status">🔒 Confidential</span>
+          </div>
+          <h4>Plant Performance & Operational Efficiency Dashboard</h4>
+          <p class="proj-overview">Excel-based dashboard to monitor water treatment plant performance, compare actual operating results against design parameters, and analyze operational efficiency across clients and plant sites. Used by operations teams for periodic review.</p>
+        </div>
+        <!-- Preview Image -->
+        <div class="proj-media" onclick="openLightbox('Plant-Performance-Dashboard.png', 'Plant Performance & Operational Efficiency Dashboard')">
+          <img src="Plant-Performance-Dashboard.png" alt="Plant Performance Dashboard" />
+          <div class="proj-media-overlay"><span>🔍 Click to expand</span></div>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Compared designed vs. actual recovery rates to evaluate performance against design expectations</li>
+              <li>Analyzed permeate generation and other relevant plant operating parameters</li>
+              <li>Organized plant running/stoppage information and downtime reasons for operational review</li>
+              <li>Enabled comparisons across clients and plant sites</li>
+              <li>Incorporated date-based filtering, KPI summaries & trend visualizations</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Analytical Capabilities</p>
+            <div class="highlight-list">
+              <span class="highlight">⚙️ Designed vs Actual Recovery</span>
+              <span class="highlight">💧 Permeate Production Monitoring</span>
+              <span class="highlight">📉 Downtime Analysis</span>
+              <span class="highlight">🏭 Multi-site Comparisons</span>
+              <span class="highlight">⚠️ Underperformance Detection</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Microsoft Excel</span><span class="tag">KPI Analysis</span><span class="tag">Operational Analytics</span><span class="tag">Data Visualization</span><span class="tag">Dashboard Development</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CATEGORY: Engineering & Apps -->
+  <div class="proj-category reveal" data-cat="engineering">
+    <div class="proj-cat-header">
+      <span class="proj-cat-icon">⚙️</span>
+      <div>
+        <h3>Data Engineering & Applications</h3>
+        <p>Production-deployed Python apps, ETL pipelines & Streamlit dashboards</p>
+      </div>
+    </div>
+    <div class="proj-case-grid">
+
+      <div class="proj-case glass">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge professional">Professional · Roserve Enviro</span>
+            <span class="proj-status">🚧 Not Yet Deployed</span>
+          </div>
+          <h4>Real-Time Plant Parameter Monitoring Dashboard</h4>
+          <p class="proj-overview">A Streamlit application that lets plant operators monitor live parameters like pH, flow rate, and pressure across multiple sites — with each user only seeing the data for their own plant.</p>
+        </div>
+        <!-- Video Recording -->
+        <div class="proj-video">
+          <video controls preload="metadata" poster="">
+            <source src="Plant-Parameter-Monitoring-DYEFIN.mp4" type="video/mp4">
+          </video>
+          <p class="proj-video-label">🎥 Screen recording of the live application</p>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Built ETL workflows to extract, clean, transform & standardize PLC data into MySQL</li>
+              <li>Developed Streamlit dashboards monitoring pH, flow rate, pressure & operational KPIs</li>
+              <li>Configured automated 30-minute data refresh intervals</li>
+              <li>Implemented user authentication & RBAC — users access only their authorized plant site</li>
+              <li>Containerized with Docker & deployed to shared production server</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Key Capabilities</p>
+            <div class="highlight-list">
+              <span class="highlight">🔐 Role-Based Access Control</span>
+              <span class="highlight">⏱️ 30-min Auto Refresh</span>
+              <span class="highlight">🐳 Docker Deployed</span>
+              <span class="highlight">📈 Historical Trend Analysis</span>
+              <span class="highlight">🏭 Multi-site Monitoring</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">MySQL</span><span class="tag">Docker</span><span class="tag">ETL</span><span class="tag">RBAC</span>
+        </div>
+      </div>
+
+      <div class="proj-case glass">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge professional">Professional · Roserve Enviro</span>
+          </div>
+          <h4>Custom Business Analytics Platform</h4>
+          <p class="proj-overview">Developed a cloud-hosted business analytics platform to replace the company's Power BI licensing dependency, providing a centralized interface for accessing and managing business dashboards across Finance and Operational Efficiency.</p>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Developed a React-based web application to centralize access to business dashboards</li>
+              <li>Structured the platform into Finance and Operational Efficiency modules to organize dashboards by business function</li>
+              <li>Integrated a SQL database into the application environment to support data management</li>
+              <li>Configured a GitHub-connected CI/CD deployment workflow using Dokploy</li>
+              <li>Hosted the application on cloud infrastructure, making dashboards accessible through a centralized web platform</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Key Capabilities</p>
+            <div class="highlight-list">
+              <span class="highlight">⚛️ React Frontend</span>
+              <span class="highlight">☁️ Cloud Hosted</span>
+              <span class="highlight">🔄 GitHub CI/CD via Dokploy</span>
+              <span class="highlight">📊 Centralized Dashboard Access</span>
+              <span class="highlight">💰 Finance & Ops Reporting</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">React</span><span class="tag">SQL</span><span class="tag">Dokploy</span><span class="tag">Cloud</span><span class="tag">GitHub</span><span class="tag">CI/CD</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CATEGORY: Analysis -->
+  <div class="proj-category reveal" data-cat="analysis">
+    <div class="proj-cat-header">
+      <span class="proj-cat-icon">🔍</span>
+      <div>
+        <h3>Data Analysis</h3>
+        <p>SQL & Python deep-dives into real datasets for business insight generation</p>
+      </div>
+    </div>
+    <div class="proj-case-grid">
+
+      <div class="proj-case glass full-width">
+        <div class="proj-case-top">
+          <div class="proj-case-meta">
+            <span class="project-badge personal">Personal</span>
+            <a href="https://github.com/Fayzannn/Ecommerce-Data-Analysis-using-SQL-Python/blob/main/ecommerce_data_analysis.ipynb" target="_blank" class="proj-link">View on GitHub →</a>
+          </div>
+          <h4>E-Commerce Data Analysis</h4>
+          <p class="proj-overview">Analyzed an e-commerce dataset using SQL to investigate sales performance and customer purchasing behavior, then visualized findings using Python. Explored opportunities for improving promotional strategies and product placement through data-driven insights.</p>
+        </div>
+        <div class="proj-case-body">
+          <div class="proj-case-col">
+            <p class="case-label">What I Built</p>
+            <ul>
+              <li>Used SQL joins, subqueries & window functions to query and analyze the dataset</li>
+              <li>Investigated sales patterns & customer purchasing behavior</li>
+              <li>Used Python & Pandas to work with and extend analytical results</li>
+              <li>Created visualizations using Matplotlib & Seaborn to communicate trends</li>
+              <li>Explored promotional strategy & product placement improvements</li>
+            </ul>
+          </div>
+          <div class="proj-case-col">
+            <p class="case-label">Skills Demonstrated</p>
+            <div class="highlight-list">
+              <span class="highlight">🔍 SQL Window Functions & CTEs</span>
+              <span class="highlight">🛒 Customer Behavior Analysis</span>
+              <span class="highlight">📈 Sales Pattern Analysis</span>
+              <span class="highlight">🎨 Visual Storytelling</span>
+            </div>
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">EDA</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="section-header">
+    <span class="section-tag">04 — Skills</span>
+    <h2>My Toolkit</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">💻</div>
+      <h3>Programming</h3>
+      <div class="skill-tags">
+        <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">React</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">PySpark</span>
+      </div>
+    </div>
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">📊</div>
+      <h3>BI & Visualization</h3>
+      <div class="skill-tags">
+        <span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span>
+      </div>
+    </div>
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">🔧</div>
+      <h3>Data Engineering</h3>
+      <div class="skill-tags">
+        <span class="tag">ETL/ELT</span><span class="tag">Data Modelling</span><span class="tag">Star Schema</span><span class="tag">MySQL</span><span class="tag">REST APIs</span><span class="tag">Apache Airflow</span>
+      </div>
+    </div>
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">📈</div>
+      <h3>Analytics</h3>
+      <div class="skill-tags">
+        <span class="tag">EDA</span><span class="tag">KPI Analysis</span><span class="tag">Revenue Analysis</span><span class="tag">Customer Segmentation</span><span class="tag">Operational Analytics</span><span class="tag">Forecasting</span>
+      </div>
+    </div>
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">🚀</div>
+      <h3>Deployment & DevOps</h3>
+      <div class="skill-tags">
+        <span class="tag">Docker</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Dokploy</span><span class="tag">NeevCloud</span><span class="tag">AWS</span>
+      </div>
+    </div>
+    <div class="skill-group glass reveal">
+      <div class="skill-icon">🤖</div>
+      <h3>AI & ML</h3>
+      <div class="skill-tags">
+        <span class="tag">ML (Honors)</span><span class="tag">Hypothesis Testing</span><span class="tag">A/B Testing</span><span class="tag">Statistical Analysis</span><span class="tag">Microsoft Fabric</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-tag">05 — Contact</span>
+    <h2>Let's Build Something</h2>
+  </div>
+  <div class="contact-wrap glass">
+    <p class="contact-sub">Have an idea, a problem to solve, or just want to connect? My inbox is always open.</p>
+    <div class="contact-links">
+      <a href="mailto:shaikhfaizan8282@gmail.com" class="contact-item">
+        <span class="contact-icon">✉️</span>
+        <span>shaikhfaizan8282@gmail.com</span>
+      </a>
+      <a href="tel:+918080688826" class="contact-item">
+        <span class="contact-icon">📱</span>
+        <span>+91 80806 88826</span>
+      </a>
+      <a href="https://linkedin.com" target="_blank" class="contact-item">
+        <span class="contact-icon">💼</span>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://github.com/Fayzannn" target="_blank" class="contact-item">
+        <span class="contact-icon">🐙</span>
+        <span>github.com/Fayzannn</span>
+      </a>
+      <a href="https://public.tableau.com/app/profile/faizan.shaikh4021" target="_blank" class="contact-item">
+        <span class="contact-icon">📊</span>
+        <span>Tableau Public</span>
+      </a>
+    </div>
+    <a href="mailto:shaikhfaizan8282@gmail.com" class="btn-primary">Say Hello 👋</a>
+  </div>
+</section>
+
+<footer>
+  <p>Designed & Built by <span>Faizan Shaikh</span> · 2025</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
